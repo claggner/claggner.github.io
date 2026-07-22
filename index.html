@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Computational Chemistry & AI/ML for Drug Discovery — Christian Laggner Chemistry Consulting</title>
+<meta name="description" content="Consulting in computational chemistry, cheminformatics, and AI/ML for small-molecule drug discovery — structure- and ligand-based, target ID to lead optimization. SF Bay Area and remote." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css?v=20260721e" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="index.html" aria-label="Christian Laggner Chemistry Consulting — home">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <circle cx="16" cy="6" r="3" fill="currentColor"/>
+        <circle cx="6" cy="22" r="3" fill="var(--brand)"/>
+        <circle cx="26" cy="22" r="3" fill="var(--brand)"/>
+        <circle cx="16" cy="17" r="2.2" fill="var(--spark)"/>
+        <path d="M16 8.5 16 15M14.2 18.3 8 20.5M17.8 18.3 24 20.5" stroke="currentColor" stroke-width="1.3" opacity=".55"/>
+      </svg>
+      <span class="brand__name"><b>Christian Laggner</b> <span>Chemistry Consulting</span></span>
+    </a>
+    <div class="nav__links">
+      <a class="nav__hideable" href="#services">Services</a>
+      <a class="nav__hideable" href="#how">How I work</a>
+      <a class="nav__hideable" href="#who">Who I am</a>
+      <a class="navcta" href="#contact">Get in touch</a>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle light/dark theme" title="Toggle theme">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v1M12 20v1M4.2 4.2l.7.7M19.1 19.1l.7.7M3 12h1M20 12h1M4.2 19.8l.7-.7M19.1 4.9l.7-.7"/><circle cx="12" cy="12" r="4.2"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <canvas id="mol" class="hero__canvas" data-view="landscape" data-style="gentle" data-speed="0.75" data-rotate="1" aria-hidden="true"></canvas>
+  <div class="wrap hero__in">
+    <p class="eyebrow reveal">Computational chemistry consulting</p>
+    <h1 class="reveal">AI/ML and established methods for small-molecule drug discovery</h1>
+    <p class="lede reveal">From target evaluation and hit finding to lead optimization — structure- and ligand-based, 2D and 3D. Expert methods, honestly applied, with a critical eye for the artifacts and biases present in our models and data.</p>
+    <div class="hero__meta reveal">
+      <span class="tag">Virtual screening</span>
+      <span class="tag">Lead optimization</span>
+      <span class="tag">AI/ML evaluation</span>
+      <span class="tag">Library design</span>
+    </div>
+    <div class="hero__cta reveal">
+      <a class="btn btn--primary" href="#contact">Start a project</a>
+      <a class="btn btn--ghost" href="#services">Explore services</a>
+    </div>
+  </div>
+</header>
+
+<!-- SERVICES (lead) -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Services</p>
+      <h2>What I do</h2>
+      <p>Broad experience across AI and traditional computational chemistry — from a fast second opinion to embedded, hands-on discovery work.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <svg class="card__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/><ellipse cx="12" cy="12" rx="3.5" ry="9"/></svg>
+        <h3>Structure-based discovery</h3>
+        <p>Small-molecule docking, AI/ML-powered structure-based screening, large virtual HTS, generative design, pharmacophore modeling, co-folding, homology models, binding-site and pose prediction, ligand design, and ADMET prediction.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="card__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/><path d="M8 8 5 5M16 8l3-3M8 16l-3 3M16 16l3 3" opacity=".6"/></svg>
+        <h3>AI/ML advisory</h3>
+        <p>Advisor, tester, and user of AI/ML software with a critical eye for artifacts and biases. Evaluate and validate models across target ID, hit ID, and lead optimization; guide generative-AI development.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="card__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.5-7-10a7 7 0 0 1 14 0c0 5.5-7 10-7 10Z"/><circle cx="12" cy="11" r="2.5"/></svg>
+        <h3>Target evaluation &amp; strategy</h3>
+        <p>Evaluation of protein targets and screening strategy for early-stage programs — the up-front thinking that decides whether a campaign is worth running, and how.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="card__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="19" cy="17" r="2"/></svg>
+        <h3>Library design &amp; cheminformatics</h3>
+        <p>Screening-library design, chemical-space exploration, and analysis of screening hits: data mining, clustering, diversity analysis, SAR, structural alerts, and ultra-large library exploration.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- AI NAVIGATOR BAND -->
+<section class="band">
+  <div class="wrap section band__in">
+    <div class="reveal">
+      <p class="eyebrow">Not sure where to start?</p>
+      <h2>Unclear about your AI needs — and how to meet them?</h2>
+      <p>Whether the right next step is expanding your team, choosing software, or bringing in outside services, I help you figure out what will actually move your programs forward — and what's just hype.</p>
+      <a class="btn btn--spark" href="#contact">Let's figure it out</a>
+    </div>
+    <div class="reveal" aria-hidden="true">
+      <div class="stats" style="grid-template-columns:1fr;">
+        <div class="stat"><div class="stat__n" style="font-size:var(--step-1)">Software</div><div class="stat__l">Choose, test, and validate the right tools and workflows</div></div>
+        <div class="stat"><div class="stat__n" style="font-size:var(--step-1)">Services</div><div class="stat__l">Identify, connect with, and evaluate AI service providers</div></div>
+        <div class="stat"><div class="stat__n" style="font-size:var(--step-1)">Hiring</div><div class="stat__l">Scope your needs and potential roles, evaluate candidates' methods</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK -->
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">How I work</p>
+      <h2>Engagements that fit the question in front of you</h2>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <span class="card__no">01</span>
+        <h3>Focused evaluation</h3>
+        <p>A bounded question — is this target tractable? does this hypothesis hold up? — answered with a clear, honest write-up you can act on.</p>
+      </article>
+      <article class="card reveal">
+        <span class="card__no">02</span>
+        <h3>Ongoing advisory</h3>
+        <p>A recurring computational-chemistry voice in your team's decisions: method choices, software, hiring, and sanity checks on results.</p>
+      </article>
+      <article class="card reveal">
+        <span class="card__no">03</span>
+        <h3>Embedded project work</h3>
+        <p>Hands-on discovery: library design, virtual screening, SAR, and ligand design delivered as part of the team — on-site in the SF Bay Area or fully remote.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHO I AM (condensed credibility) -->
+<section class="section" id="who" style="background:var(--bg-elev);border-block:1px solid var(--border-2);">
+  <div class="wrap split">
+    <div class="split__side">
+      <p class="eyebrow">Who I am</p>
+      <figure class="side-portrait reveal"><img src="assets/portrait.jpg" width="900" height="1018" alt="Christian Laggner, Ph.D." loading="lazy" /></figure>
+    </div>
+    <div class="split__main">
+      <div class="prose reveal">
+        <p style="font-size:var(--step-1);color:var(--text);line-height:1.5;">Christian Laggner, Ph.D. — a computational chemist with 20+ years in small-molecule drug discovery and a strong background in organic and medicinal chemistry.</p>
+        <p>Applying AI/ML in drug discovery since 2017, including as <strong>Associate Director of CADD at Atomwise</strong>, plus roles at Evotec and a UCSF postdoc in the Shoichet lab. My PhD work produced the compound series Esteve developed into their Phase II clinical candidate <strong>E-52862 (S1RA)</strong>. Recent clients range from pre-seed startups to clinical-stage biotech companies in cardiovascular and oncology discovery as well as service providers in AI-driven drug discovery.</p>
+      </div>
+      <div class="stats stats--2x2 reveal" style="margin-top:1.8rem;">
+        <div class="stat"><div class="stat__n"><b>20+</b></div><div class="stat__l">Years in drug discovery</div></div>
+        <div class="stat"><div class="stat__n"><b>9</b></div><div class="stat__l">Years of AI/ML in discovery</div></div>
+        <div class="stat"><div class="stat__n"><b>53</b></div><div class="stat__l">Peer-reviewed papers</div></div>
+        <div class="stat"><div class="stat__n"><b>5</b></div><div class="stat__l">Patents</div></div>
+      </div>
+      <div class="proof proof--one reveal" style="margin-top:1.6rem;">
+        <span class="muted">Published in</span><span>Nature · Nat.&nbsp;Chem.&nbsp;Biol.</span>
+        <span class="muted">· ACS member · journal reviewer</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="wrap contact__grid">
+    <div class="reveal">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Let's talk</h2>
+      <p class="prose" style="color:var(--text-dim)">Tell me about the target, the program, or the model you're working on and the challenges you're facing. First conversation is free — we'll figure out whether and how I can help. Conversations are confidential, and I'm glad to sign an NDA before we get into specifics.</p>
+      <p class="avail"><span class="dot"></span> Available on-site in the SF Bay Area &amp; remote worldwide</p>
+    </div>
+    <div class="contact__links reveal">
+      <a href="mailto:christian@christianlaggner.com"><span class="lbl">email</span> christian@christianlaggner.com</a>
+      <a href="https://www.linkedin.com/in/christianlaggner/" target="_blank" rel="noopener"><span class="lbl">linkedin</span> /in/christianlaggner</a>
+      <span class="avail" style="margin-top:.3rem"><span class="lbl" style="font-family:var(--font-mono)">based in</span>&nbsp;San Mateo, California</span>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>© 2026 Christian Laggner Chemistry Consulting LLC</span>
+    <span>Computational chemistry &amp; AI/ML · Drug discovery</span>
+  </div>
+</footer>
+
+<script src="assets/terrain.js?v=20260721"></script>
+</body>
+</html>
